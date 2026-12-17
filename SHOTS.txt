@@ -1,0 +1,15 @@
+hook | Telefoningizdagi har bir dastur bitta o'zbek yurtdoshining ismini olib yuradi.
+name | Uning ismi al-Xorazmiy. Ming ikki yuz yildan ko'proq oldin Xorazmdan chiqqan olim.
+house | Bilasizmi, u Bag'doddagi Donishmandlik uyida ishlagan. U yerda dunyo bilimlari yig'ilardi.
+caliph | Xalifa al-Ma'mun olimlarni rag'batlantirardi. Al-Xorazmiy esa muhim kitob yozishga kirishdi.
+book | Sakkiz yuz o'ttizinchi yillarda u tenglamalarni qadamma-qadam yechish haqida kitob yozdi.
+jabr | Kitob nomida "al-jabr" degan so'z bor edi. Ingliz tilidagi "algebra" so'zi shundan paydo bo'lgan.
+zero | Uning boshqa asari orqali nol va o'nlik sanoq tizimi G'arbga tarqaldi. Biz bugun ishlatadigan raqamlar.
+latin | O'n ikkinchi asrda kitob lotin tiliga o'girildi. Yevropa universitetlari asrlar davomida undan o'rgandi.
+but | Lekin Yevropada uning ismini lotincha yozishdi: Algoritmi.
+recipe | Bilasizmi, algoritm oddiy retsept kabi. Qadamlarni tartib bilan bajarsangiz, natija chiqadi.
+today | Xarita, qidiruv, ijtimoiy tarmoq, hammasi shunday qadamlardan iborat.
+so | Shunday qilib, uning ismi so'zga aylandi. So'z esa butun texnologiyaning nomiga.
+english | Ingliz tilidagi "algorithm" va "algebra" so'zlari ikkalasi ham uning ishidan kelib chiqqan.
+twist | Ming ikki yuz yil oldin yurtimizdan chiqqan g'oya endi sizning qo'lingizda. Uni o'rganish vaqti keldi.
+cta | Johnsmaktabida IT va ingliz tilini birga o'rganing. Telegramda @JaloldinShoxobov yozing.
